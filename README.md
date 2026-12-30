@@ -2,7 +2,7 @@
 
 A local-first, installable web app (PWA) designed for iPhone 16 Safari. No server, account or subscription.
 
-## Run and build
+## Run and build (inside `source/`)
 ```
 npm install
 npm run dev       # local development
@@ -10,11 +10,13 @@ npm run build     # output in dist/
 npm run preview   # serve the build, then: python tools/e2e.py
 ```
 
-## Put it on GitHub Pages
-1. Push this folder to a GitHub repository on the `main` branch.
-2. Repository **Settings → Pages → Source: GitHub Actions**.
-3. The included workflow builds and publishes it.
-4. On the iPhone, open the page in Safari → Share → **Add to Home Screen**.
+## GitHub Pages
+The repository root holds the built app; the code is in `source/`.
+Settings → Pages → Deploy from a branch → `main` / `(root)`.
+After changing anything in `source/`, run `sh source/publish.sh`, then commit and push.
+Do not edit the files in the root by hand.
+
+On the iPhone, open the page in Safari → Share → **Add to Home Screen**.
 
 ## Narration
 Recorded ahead of time with the Kokoro-82M neural voice (Apache 2.0) into `public/audio/<voice>/`.
