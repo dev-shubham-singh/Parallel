@@ -1,0 +1,1644 @@
+{
+ "practices": [
+  {
+   "id": "pure",
+   "category": "PURE Technique",
+   "title": "PURE Technique",
+   "art": "portal",
+   "featured": true,
+   "blurb": "A five stage guided journey to explore a preferred version of yourself.",
+   "durations": [
+    10,
+    15,
+    20,
+    30,
+    40
+   ],
+   "duration": 20,
+   "variantLabel": "What would you like to explore?",
+   "custom": true,
+   "variants": [
+    {
+     "id": "confidence",
+     "title": "Quiet confidence",
+     "lines": [
+      "Today you are exploring quiet confidence.",
+      "Think of a moment in your day where you would like to feel more sure of yourself."
+     ]
+    },
+    {
+     "id": "peace",
+     "title": "Deep peace",
+     "lines": [
+      "Today you are exploring deep peace.",
+      "Think of what an unhurried, settled day would feel like for you."
+     ]
+    },
+    {
+     "id": "creativity",
+     "title": "Creative flow",
+     "lines": [
+      "Today you are exploring creative flow.",
+      "Think of something you would love to make, with no need for it to be perfect."
+     ]
+    },
+    {
+     "id": "vitality",
+     "title": "Strength and vitality",
+     "lines": [
+      "Today you are exploring strength and vitality.",
+      "Think of how you would like to feel in your body as you move through a day."
+     ]
+    },
+    {
+     "id": "connection",
+     "title": "Warm connection",
+     "lines": [
+      "Today you are exploring warm connection.",
+      "Think of how you would like to meet the people around you."
+     ]
+    },
+    {
+     "id": "abundance",
+     "title": "Sufficiency and ease",
+     "lines": [
+      "Today you are exploring a sense of enough, and ease with resources.",
+      "Think of how you would make choices if you felt steady rather than worried."
+     ]
+    },
+    {
+     "id": "custom",
+     "title": "My own intention",
+     "lines": [
+      "Bring to mind the experience you wrote down.",
+      "Say it to yourself once, in simple words, and let it be."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "define",
+     "name": "Define your preferred reality",
+     "short": "Define",
+     "weight": 0.14,
+     "instruction": "Choose a quality or experience you would like to explore.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time.",
+      "This is the PURE practice, a journey in imagination and attention.",
+      "First, choose what you would like to explore. Something you want to be, to do, or to have.",
+      "It helps to choose something that feels within reach, and that you are willing to live up to.",
+      "?If you are unsure, think of something you have had enough of, and turn toward its opposite."
+     ],
+     "variant": true
+    },
+    {
+     "id": "zero",
+     "name": "Relax into Zero Point",
+     "short": "Zero Point",
+     "weight": 0.28,
+     "instruction": "Relax the body and mind, let thoughts come and go, and rest in neutral awareness.",
+     "lines": [
+      "Now, let the intention go. You do not need to hold it. It will be there.",
+      "We return to stillness before we look at anything new.",
+      "Soften the muscles around your eyes and your forehead.",
+      "Let your jaw loosen, and your tongue rest.",
+      "Allow your shoulders to drop, just a little.",
+      "?Feel your arms growing heavy and warm.",
+      "?Let your chest and your belly be soft.",
+      "Release your hips, your legs, and the soles of your feet.",
+      "Let your breathing find its own rhythm.",
+      "One by one, let go of the things you should do, and the things you must do.",
+      "They can wait. For now, they do not need you.",
+      "Thoughts may drift by, like clouds across a wide sky.",
+      "You are the sky. You do not have to chase them, or push them away.",
+      "?Let opinions and labels go quiet.",
+      "Rest as the one who notices. Neither wanting, nor resisting.",
+      "?Stay here, in the open quiet."
+     ],
+     "variant": false
+    },
+    {
+     "id": "explore",
+     "name": "Observe the alternate self",
+     "short": "Explore",
+     "weight": 0.22,
+     "instruction": "Let an impression of a possible version of you appear, without effort.",
+     "lines": [
+      "From this stillness, allow an image to appear.",
+      "A version of you for whom what you chose already feels natural.",
+      "There is no need to build it. Let it arrive, as a memory arrives.",
+      "It may be a clear picture, or only a sense, or a mood. All of these are welcome.",
+      "Look at this version of you. How are they standing, or sitting?",
+      "Where are they? Notice the light, and what is around them.",
+      "?Notice their face, and the way they breathe.",
+      "?What are they doing, simply and without strain?",
+      "Watch for a while, with friendly curiosity."
+     ],
+     "variant": false
+    },
+    {
+     "id": "embody",
+     "name": "Enter the new viewpoint",
+     "short": "Embody",
+     "weight": 0.24,
+     "instruction": "Look out through their eyes. Notice body sense, feeling and surroundings.",
+     "lines": [
+      "When it feels right, step closer.",
+      "Instead of looking at this version of you, look as them.",
+      "Let the picture surround you. See through their eyes.",
+      "Feel how this body holds itself. The shoulders. The breath. The face.",
+      "Look down at your hands. Reach out, and touch something nearby.",
+      "Notice the temperature of the air, and the sounds in this place.",
+      "?Is there a scent, or a taste?",
+      "What feels ordinary here, that once felt far away?",
+      "Let gratitude, ease, or quiet happiness come, if it wants to. Do not force it.",
+      "Enjoy being here, only for its own sake."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Rest in fulfillment, then return",
+     "short": "Return",
+     "weight": 0.12,
+     "instruction": "Rest in the feeling, then return to the room you are in.",
+     "lines": [
+      "Now rest. There is nothing to make happen.",
+      "Let the feeling settle somewhere in your body, where you can find it again.",
+      "You do not need to wait for anything, or look for signs.",
+      "Simply carry this viewpoint into ordinary life, and do what is in front of you, with care.",
+      "If one small, sensible step comes to mind, you might take it today.",
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "zero",
+   "category": "Zero Point",
+   "title": "Zero Point",
+   "art": "zero",
+   "featured": true,
+   "blurb": "Relax, release and rest in a neutral state of awareness.",
+   "durations": [
+    5,
+    10,
+    15,
+    20
+   ],
+   "duration": 10,
+   "stages": [
+    {
+     "id": "settle",
+     "name": "Settle in",
+     "short": "Settle",
+     "weight": 0.14,
+     "instruction": "Find a comfortable position.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time."
+     ],
+     "variant": false
+    },
+    {
+     "id": "body",
+     "name": "Relax the body",
+     "short": "Relax",
+     "weight": 0.18,
+     "instruction": "Let each part of the body soften.",
+     "lines": [
+      "Soften the muscles around your eyes and your forehead.",
+      "Let your jaw loosen, and your tongue rest.",
+      "Allow your shoulders to drop, just a little.",
+      "?Feel your arms growing heavy and warm.",
+      "?Let your chest and your belly be soft.",
+      "Release your hips, your legs, and the soles of your feet."
+     ],
+     "variant": false
+    },
+    {
+     "id": "breath",
+     "name": "Observe the breath",
+     "short": "Breathe",
+     "weight": 0.18,
+     "instruction": "Watch the breath without changing it.",
+     "lines": [
+      "Turn your attention to your breathing.",
+      "There is no need to change it. Let the body breathe itself.",
+      "Feel the cool air coming in, and the warmer air going out.",
+      "?Notice the small pause between one breath and the next."
+     ],
+     "variant": false
+    },
+    {
+     "id": "thoughts",
+     "name": "Let thoughts come and go",
+     "short": "Allow",
+     "weight": 0.18,
+     "instruction": "Thoughts may pass like clouds.",
+     "lines": [
+      "Thoughts will come. That is what minds do.",
+      "Let each one arrive, and let it leave, without following.",
+      "?You might notice it, the way you notice a cloud, and return to the quiet behind it."
+     ],
+     "variant": false
+    },
+    {
+     "id": "release",
+     "name": "Release control, rest in awareness",
+     "short": "Rest",
+     "weight": 0.22,
+     "instruction": "Nothing to do. Rest as the observer.",
+     "lines": [
+      "Now let go of trying to do this well.",
+      "You do not need to stop your thoughts, or reach any special state.",
+      "Stop doing anything at all, except noticing.",
+      "And even noticing happens by itself.",
+      "Nothing to gain here, and nothing to push away.",
+      "Rest in this plain, open awareness."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return gently",
+     "short": "Return",
+     "weight": 0.1,
+     "instruction": "Come back to the room.",
+     "lines": [
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "parallel",
+   "category": "Parallel Self Exploration",
+   "title": "Parallel Self Exploration",
+   "art": "parallel",
+   "featured": true,
+   "blurb": "Explore different possible versions of you and their life experiences.",
+   "durations": [
+    10,
+    15,
+    20,
+    30
+   ],
+   "duration": 20,
+   "variantLabel": "Which version will you visit?",
+   "custom": true,
+   "variants": [
+    {
+     "id": "success",
+     "title": "Successful Self",
+     "lines": [
+      "This version of you has brought something meaningful to completion.",
+      "Notice what success means to them, beyond applause."
+     ]
+    },
+    {
+     "id": "confident",
+     "title": "Confident Self",
+     "lines": [
+      "This version of you speaks plainly and takes up their own space.",
+      "Notice how they meet a moment of doubt."
+     ]
+    },
+    {
+     "id": "independent",
+     "title": "Financially Independent Self",
+     "lines": [
+      "This version of you handles money calmly, and their needs are met.",
+      "Notice the habits of patience and care that support this."
+     ]
+    },
+    {
+     "id": "powerful",
+     "title": "Physically Powerful Self",
+     "lines": [
+      "This version of you feels strong and capable in their body.",
+      "Notice how they train, how they rest, and how they are kind to themselves."
+     ]
+    },
+    {
+     "id": "social",
+     "title": "Socially Confident Self",
+     "lines": [
+      "This version of you is at ease among people.",
+      "Notice how they listen, and how they begin a conversation."
+     ]
+    },
+    {
+     "id": "peaceful",
+     "title": "Peaceful Self",
+     "lines": [
+      "This version of you moves through the day without rushing.",
+      "Notice what they have chosen to leave out."
+     ]
+    },
+    {
+     "id": "creative",
+     "title": "Creative Self",
+     "lines": [
+      "This version of you makes things often, and enjoys the unfinished parts.",
+      "Notice where they work, and what they make."
+     ]
+    },
+    {
+     "id": "aware",
+     "title": "Expanded Awareness Self",
+     "lines": [
+      "This version of you notices a great deal, and reacts very little.",
+      "Notice the quality of their attention."
+     ]
+    },
+    {
+     "id": "lifestyle",
+     "title": "Ideal Lifestyle Self",
+     "lines": [
+      "This version of you lives in a way that suits them well.",
+      "Notice their home, their mornings, and who they share them with."
+     ]
+    },
+    {
+     "id": "wise",
+     "title": "Future Wise Self",
+     "lines": [
+      "This version of you has lived longer, and learned from it.",
+      "Notice how gently they look back at who you are today."
+     ]
+    },
+    {
+     "id": "custom",
+     "title": "My own scenario",
+     "lines": [
+      "Bring to mind the scenario you wrote.",
+      "Let it take shape in whatever way it likes."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "relax",
+     "name": "Become relaxed",
+     "short": "Relax",
+     "weight": 0.18,
+     "instruction": "Settle and soften.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time.",
+      "Soften the muscles around your eyes and your forehead.",
+      "Let your jaw loosen, and your tongue rest.",
+      "Allow your shoulders to drop, just a little.",
+      "?Feel your arms growing heavy and warm.",
+      "?Let your chest and your belly be soft.",
+      "Release your hips, your legs, and the soles of your feet."
+     ],
+     "variant": false
+    },
+    {
+     "id": "imagine",
+     "name": "Imagine an alternate version",
+     "short": "Imagine",
+     "weight": 0.14,
+     "instruction": "Picture many paths side by side.",
+     "lines": [
+      "Imagine many roads running side by side, each one a different way your life could unfold.",
+      "Every road carries its own version of you.",
+      "This is a journey of imagination, and you are free to explore.",
+      "Choose one road, and let yourself drift toward it."
+     ],
+     "variant": true
+    },
+    {
+     "id": "observe",
+     "name": "Observe their world",
+     "short": "Observe",
+     "weight": 0.18,
+     "instruction": "Notice the environment and their behaviour.",
+     "lines": [
+      "Look around the place where this version of you lives.",
+      "What is the first thing you notice? A colour, a window, a sound.",
+      "Now watch this person. How do they move?",
+      "?How do they speak, and how do they stay quiet?",
+      "What do they do when something goes wrong?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "perspective",
+     "name": "Explore their perspective",
+     "short": "Perspective",
+     "weight": 0.2,
+     "instruction": "Look as them, not at them.",
+     "lines": [
+      "Now step inside, and look as this person.",
+      "From here, what matters most? What matters much less than you expected?",
+      "Walk through an ordinary day. How does the morning begin?",
+      "?What fills the afternoon?",
+      "?How does the evening end?",
+      "Let their emotional tone settle over you. Notice where you feel it in your body."
+     ],
+     "variant": false
+    },
+    {
+     "id": "reflect",
+     "name": "Notice useful qualities",
+     "short": "Reflect",
+     "weight": 0.16,
+     "instruction": "Which quality could you borrow?",
+     "lines": [
+      "From inside this life, notice one or two qualities that could serve you.",
+      "Not the scenery or the luck. A way of being.",
+      "If this version of you could offer one piece of advice, what might it be?",
+      "?Let the answer come in its own words."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return to the present",
+     "short": "Return",
+     "weight": 0.14,
+     "instruction": "Come back, keeping what was useful.",
+     "lines": [
+      "Thank this version of you, and step back onto your own road.",
+      "Your life, here and now, is where anything you learned can be used.",
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "viewpoint",
+   "category": "Multi-Viewpointing",
+   "title": "Multi-Viewpointing",
+   "art": "viewpoint",
+   "blurb": "See one subject from many positions, ages and feelings.",
+   "durations": [
+    10,
+    15,
+    20,
+    30
+   ],
+   "duration": 15,
+   "variantLabel": "Choose a subject",
+   "variants": [
+    {
+     "id": "object",
+     "title": "An object",
+     "lines": [
+      "Choose a simple object you can picture clearly, perhaps a cup or a stone."
+     ]
+    },
+    {
+     "id": "home",
+     "title": "Your home",
+     "lines": [
+      "Let your subject be your home."
+     ]
+    },
+    {
+     "id": "money",
+     "title": "Money",
+     "lines": [
+      "Let your subject be money. A coin, a note, or the whole idea of it."
+     ]
+    },
+    {
+     "id": "body",
+     "title": "Your body",
+     "lines": [
+      "Let your subject be your own body, seen with kindness."
+     ]
+    },
+    {
+     "id": "person",
+     "title": "Another person",
+     "lines": [
+      "Choose another person, someone you can think about calmly."
+     ]
+    },
+    {
+     "id": "memory",
+     "title": "A memory",
+     "lines": [
+      "Choose a mild or pleasant memory. Leave painful ones for another kind of support."
+     ]
+    },
+    {
+     "id": "mind",
+     "title": "The mind",
+     "lines": [
+      "Let your subject be the mind itself, in whatever shape you give it."
+     ]
+    },
+    {
+     "id": "nature",
+     "title": "Nature",
+     "lines": [
+      "Let your subject be nature. A tree, a river, or a whole landscape."
+     ]
+    },
+    {
+     "id": "universe",
+     "title": "The universe",
+     "lines": [
+      "Let your subject be the universe, as large as you can comfortably imagine."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Arrive",
+     "short": "Arrive",
+     "weight": 0.12,
+     "instruction": "Settle and choose your subject.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time."
+     ],
+     "variant": true
+    },
+    {
+     "id": "sides",
+     "name": "Front, back and sides",
+     "short": "Sides",
+     "weight": 0.18,
+     "instruction": "Move around the subject.",
+     "lines": [
+      "Picture your subject, a little way in front of you. Look at it from the front.",
+      "Move your attention around it, and look from behind.",
+      "Now from one side. And now from the other.",
+      "?Imagine looking from above, and then from below."
+     ],
+     "variant": false
+    },
+    {
+     "id": "depth",
+     "name": "Inside, close and far",
+     "short": "Depth",
+     "weight": 0.2,
+     "instruction": "Change your distance.",
+     "lines": [
+      "Now imagine looking from inside it.",
+      "Look out from there. What does the world seem like?",
+      "Come out, and move very close. Notice the smallest details.",
+      "Now drift far away, until it is only a small shape among many things.",
+      "?Now be a neutral observer, with no opinion at all."
+     ],
+     "variant": false
+    },
+    {
+     "id": "eyes",
+     "name": "Other eyes",
+     "short": "Eyes",
+     "weight": 0.22,
+     "instruction": "Borrow other ages and feelings.",
+     "lines": [
+      "Look at it as you did when you were very young.",
+      "Now look as a much older version of you might.",
+      "Look as someone who loves it.",
+      "Look as someone who finds it dull.",
+      "?Look as someone who is wary of it.",
+      "Look as someone who is grateful for it.",
+      "?What appears from here that was hidden before?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "together",
+     "name": "All views together",
+     "short": "Together",
+     "weight": 0.18,
+     "instruction": "Hold several views at once.",
+     "lines": [
+      "Now, without straining, let several of these views be present together.",
+      "Front and back. Near and far. Young and old.",
+      "You do not need to hold every one. A wide, soft sense is enough.",
+      "Who is it that can take all of these viewpoints?",
+      "Rest as that wider observer."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return",
+     "short": "Return",
+     "weight": 0.1,
+     "instruction": "Come back to your own point of view.",
+     "lines": [
+      "Let the subject fade, and come back to your own two eyes.",
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "emotion",
+   "category": "Emotional Alignment",
+   "title": "Emotional Alignment",
+   "art": "emotion",
+   "blurb": "Meet one emotional quality gently, without forcing it.",
+   "durations": [
+    5,
+    10,
+    15
+   ],
+   "duration": 10,
+   "variantLabel": "Choose an emotion",
+   "variants": [
+    {
+     "id": "gratitude",
+     "title": "Gratitude",
+     "lines": [
+      "Recall one small thing you are glad of today."
+     ]
+    },
+    {
+     "id": "joy",
+     "title": "Joy",
+     "lines": [
+      "Recall a moment that made you smile, however small."
+     ]
+    },
+    {
+     "id": "relief",
+     "title": "Relief",
+     "lines": [
+      "Recall the feeling of setting down something heavy."
+     ]
+    },
+    {
+     "id": "confidence",
+     "title": "Confidence",
+     "lines": [
+      "Recall a time you managed something you were unsure of."
+     ]
+    },
+    {
+     "id": "peace",
+     "title": "Peace",
+     "lines": [
+      "Picture a place where nothing is asked of you."
+     ]
+    },
+    {
+     "id": "excitement",
+     "title": "Excitement",
+     "lines": [
+      "Think of something you are curious to discover."
+     ]
+    },
+    {
+     "id": "appreciation",
+     "title": "Appreciation",
+     "lines": [
+      "Bring to mind someone or something whose quality you admire."
+     ]
+    },
+    {
+     "id": "neutrality",
+     "title": "Emotional neutrality",
+     "lines": [
+      "Notice whatever you feel, and let it be neither good nor bad for a while."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Arrive",
+     "short": "Arrive",
+     "weight": 0.2,
+     "instruction": "Settle and notice how you are.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time.",
+      "Notice how you feel right now, and allow that to be true."
+     ],
+     "variant": false
+    },
+    {
+     "id": "recall",
+     "name": "Invite the feeling",
+     "short": "Invite",
+     "weight": 0.25,
+     "instruction": "Find a real, small doorway to the feeling.",
+     "lines": [
+      "We will invite a feeling, without pushing anything else away."
+     ],
+     "variant": true
+    },
+    {
+     "id": "body",
+     "name": "Feel it in the body",
+     "short": "Feel",
+     "weight": 0.25,
+     "instruction": "Where does it live in you?",
+     "lines": [
+      "Where does a trace of this feeling show up in your body?",
+      "Perhaps in the chest, the face, or the hands.",
+      "Give it a little room with each breath.",
+      "If it stays faint, that is completely fine. A trace is enough.",
+      "?If another feeling is here too, it may stay."
+     ],
+     "variant": false
+    },
+    {
+     "id": "carry",
+     "name": "Carry it",
+     "short": "Carry",
+     "weight": 0.18,
+     "instruction": "How might you carry this into today?",
+     "lines": [
+      "Picture one ordinary moment later today, met with a little of this quality.",
+      "?What would you do in that moment?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return",
+     "short": "Return",
+     "weight": 0.12,
+     "instruction": "Come back to the room.",
+     "lines": [
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "attention",
+   "category": "Attention Training",
+   "title": "Attention Training",
+   "art": "attention",
+   "blurb": "Practise directing and widening your attention.",
+   "durations": [
+    5,
+    10,
+    15
+   ],
+   "duration": 5,
+   "variantLabel": "Choose a practice",
+   "variants": [
+    {
+     "id": "object",
+     "title": "Single object",
+     "lines": [
+      "Choose one object you can see, or picture. Let your attention rest on it.",
+      "Notice its shape, its edges, and its colour. When you drift, return."
+     ]
+    },
+    {
+     "id": "environment",
+     "title": "Environmental awareness",
+     "lines": [
+      "With eyes open, let your attention widen to the whole room.",
+      "Notice what is near, what is far, and the space between."
+     ]
+    },
+    {
+     "id": "visual",
+     "title": "Visual attention",
+     "lines": [
+      "Keep your eyes softly open. Find five colours around you.",
+      "Then look for shadows, and then for textures."
+     ]
+    },
+    {
+     "id": "sound",
+     "title": "Sound awareness",
+     "lines": [
+      "Listen to the furthest sound you can find.",
+      "Then the nearest. Then the quiet underneath them."
+     ]
+    },
+    {
+     "id": "body",
+     "title": "Body awareness",
+     "lines": [
+      "Move your attention slowly from the top of your head to your feet.",
+      "At each place, simply notice what is there."
+     ]
+    },
+    {
+     "id": "present",
+     "title": "Present moment",
+     "lines": [
+      "Ask quietly, what is here right now?",
+      "Name one thing you see, one you hear, and one you feel."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Arrive",
+     "short": "Arrive",
+     "weight": 0.18,
+     "instruction": "Sit comfortably.",
+     "lines": [
+      "Sit comfortably, and let yourself arrive.",
+      "Take one easy breath, and let it go."
+     ],
+     "variant": false
+    },
+    {
+     "id": "focus",
+     "name": "Direct your attention",
+     "short": "Focus",
+     "weight": 0.4,
+     "instruction": "Place your attention, and return when it drifts.",
+     "lines": [
+      "Attention is like a lamp. Where you point it, things grow clearer."
+     ],
+     "variant": true
+    },
+    {
+     "id": "widen",
+     "name": "Widen",
+     "short": "Widen",
+     "weight": 0.3,
+     "instruction": "Open to everything at once.",
+     "lines": [
+      "Now let your attention open wider.",
+      "Include sounds, sensations and sights together, without choosing.",
+      "Each time you notice you have drifted, that noticing is the practice.",
+      "Let your gaze and your mind be relaxed."
+     ],
+     "variant": false
+    },
+    {
+     "id": "close",
+     "name": "Close",
+     "short": "Close",
+     "weight": 0.12,
+     "instruction": "Finish gently.",
+     "lines": [
+      "Let the practice end here.",
+      "Take a fuller breath, and continue your day."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "belief",
+   "category": "Belief Exploration",
+   "title": "Belief Exploration",
+   "art": "belief",
+   "blurb": "Look at a thought, the belief beneath it, and a more balanced view.",
+   "durations": [
+    10,
+    15
+   ],
+   "duration": 10,
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Arrive",
+     "short": "Arrive",
+     "weight": 0.16,
+     "instruction": "Settle.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time."
+     ],
+     "variant": false
+    },
+    {
+     "id": "belief",
+     "name": "Notice the belief",
+     "short": "Notice",
+     "weight": 0.22,
+     "instruction": "Which thought keeps returning?",
+     "lines": [
+      "Bring to mind a thought that has been returning lately. Choose a manageable one.",
+      "Say it silently, exactly as it sounds.",
+      "Underneath it, what are you taking to be true?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "feel",
+     "name": "Notice the feeling",
+     "short": "Feel",
+     "weight": 0.18,
+     "instruction": "What does the belief bring up?",
+     "lines": [
+      "What feeling travels with this belief?",
+      "Where do you notice it?",
+      "?You do not need to fix it. Only meet it."
+     ],
+     "variant": false
+    },
+    {
+     "id": "other",
+     "name": "Other readings",
+     "short": "Wonder",
+     "weight": 0.22,
+     "instruction": "What else could be true?",
+     "lines": [
+      "Now wonder, what else could explain what happened?",
+      "What would you say to a friend who believed this?",
+      "What evidence supports it, and what does not?",
+      "?Is there a word like always or never that could be softened?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "balance",
+     "name": "A balanced belief",
+     "short": "Balance",
+     "weight": 0.12,
+     "instruction": "Choose words you can believe.",
+     "lines": [
+      "Find a sentence that is kinder and also honest.",
+      "It should be one you can actually believe. It does not need to be cheerful."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return",
+     "short": "Return",
+     "weight": 0.1,
+     "instruction": "Come back and write it down.",
+     "lines": [
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in.",
+      "You may like to write down what you found."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "sensory",
+   "category": "Sensory Imagination",
+   "title": "Sensory Imagination",
+   "art": "beach",
+   "blurb": "Enter a scene through sight, sound, touch, scent and space.",
+   "durations": [
+    10,
+    15,
+    20
+   ],
+   "duration": 10,
+   "variantLabel": "Choose a scene",
+   "variants": [
+    {
+     "id": "beach",
+     "title": "Ocean beach",
+     "lines": [
+      "You are standing on a wide beach. The water moves in long, slow lines.",
+      "Feel the sand, warm on top and cool underneath."
+     ]
+    },
+    {
+     "id": "mountain",
+     "title": "Mountain sunrise",
+     "lines": [
+      "You are high on a mountain, just before sunrise.",
+      "The air is cool and clear, and the sky is beginning to turn gold."
+     ]
+    },
+    {
+     "id": "forest",
+     "title": "Forest",
+     "lines": [
+      "You are walking a soft path through an old forest.",
+      "Light falls between the leaves in small moving patches."
+     ]
+    },
+    {
+     "id": "city",
+     "title": "Beautiful city",
+     "lines": [
+      "You are in a beautiful city in the early evening.",
+      "Warm windows are lighting up, and voices drift from somewhere near."
+     ]
+    },
+    {
+     "id": "home",
+     "title": "Peaceful home",
+     "lines": [
+      "You are inside a peaceful home that feels like yours.",
+      "There is a favourite chair, and something comforting close by."
+     ]
+    },
+    {
+     "id": "cosmos",
+     "title": "Cosmic landscape",
+     "lines": [
+      "You are on a quiet world beneath an enormous sky.",
+      "Rivers of stars cross above you, slow and silent."
+     ]
+    },
+    {
+     "id": "dream",
+     "title": "Personal dream place",
+     "lines": [
+      "Let your own dream place form around you.",
+      "It may be real, remembered, or entirely invented."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Arrive",
+     "short": "Arrive",
+     "weight": 0.14,
+     "instruction": "Settle.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time."
+     ],
+     "variant": false
+    },
+    {
+     "id": "sight",
+     "name": "Enter the scene",
+     "short": "Sight",
+     "weight": 0.2,
+     "instruction": "Look around.",
+     "lines": [
+      "Let a scene begin to form."
+     ],
+     "variant": true
+    },
+    {
+     "id": "sound",
+     "name": "Sound and touch",
+     "short": "Touch",
+     "weight": 0.22,
+     "instruction": "Listen, then reach out.",
+     "lines": [
+      "What colours do you see? What catches the light?",
+      "Listen. What is the closest sound, and what is the most distant?",
+      "Reach out and touch something. Is it rough or smooth, warm or cool?",
+      "?Feel the air on your skin."
+     ],
+     "variant": false
+    },
+    {
+     "id": "scent",
+     "name": "Scent, taste and feeling",
+     "short": "Senses",
+     "weight": 0.2,
+     "instruction": "Let scent and emotion arrive.",
+     "lines": [
+      "Is there a scent here?",
+      "If there is something to eat or drink, notice its taste.",
+      "What feeling does this place give you?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "depth",
+     "name": "Depth and space",
+     "short": "Space",
+     "weight": 0.14,
+     "instruction": "Sense how far the scene goes.",
+     "lines": [
+      "Notice what is in front of you, and what is behind you.",
+      "Sense how far this place stretches in every direction.",
+      "Wander for a while, wherever you like."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return",
+     "short": "Return",
+     "weight": 0.1,
+     "instruction": "Come back to the room.",
+     "lines": [
+      "Let the scene grow soft, knowing you can visit again.",
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "category": "Future Self",
+   "title": "Future Self Exploration",
+   "art": "future",
+   "blurb": "Meet a wiser, more experienced possible version of yourself.",
+   "durations": [
+    10,
+    15,
+    20
+   ],
+   "duration": 15,
+   "variantLabel": "How far ahead?",
+   "variants": [
+    {
+     "id": "5",
+     "title": "5 years",
+     "lines": [
+      "Imagine a possible you, five years from now."
+     ]
+    },
+    {
+     "id": "10",
+     "title": "10 years",
+     "lines": [
+      "Imagine a possible you, ten years from now."
+     ]
+    },
+    {
+     "id": "25",
+     "title": "25 years",
+     "lines": [
+      "Imagine a possible you, twenty five years from now."
+     ]
+    },
+    {
+     "id": "50",
+     "title": "50 years",
+     "lines": [
+      "Imagine a possible you, fifty years from now, seen with great tenderness."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Arrive",
+     "short": "Arrive",
+     "weight": 0.18,
+     "instruction": "Settle.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time.",
+      "Soften the muscles around your eyes and your forehead.",
+      "Let your jaw loosen, and your tongue rest.",
+      "Allow your shoulders to drop, just a little.",
+      "?Feel your arms growing heavy and warm.",
+      "?Let your chest and your belly be soft.",
+      "Release your hips, your legs, and the soles of your feet."
+     ],
+     "variant": false
+    },
+    {
+     "id": "meet",
+     "name": "Meet them",
+     "short": "Meet",
+     "weight": 0.2,
+     "instruction": "Let a wiser self appear.",
+     "lines": [
+      "This is not a prediction. It is a conversation in imagination."
+     ],
+     "variant": true
+    },
+    {
+     "id": "ask",
+     "name": "Ask your questions",
+     "short": "Ask",
+     "weight": 0.3,
+     "instruction": "Ask, then listen.",
+     "lines": [
+      "Sit beside this wiser self. Notice how they look at you.",
+      "Ask them, what turned out to matter?",
+      "Wait, and let an answer form.",
+      "Ask them, what was I worrying about that I could have held more lightly?",
+      "Ask them, what should I begin now?",
+      "?Ask any question of your own."
+     ],
+     "variant": false
+    },
+    {
+     "id": "view",
+     "name": "See as them",
+     "short": "See",
+     "weight": 0.18,
+     "instruction": "Look back at today through their eyes.",
+     "lines": [
+      "Now look as this older self, back at the person you are today.",
+      "What do you appreciate about them?",
+      "?What would you like them to know?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return",
+     "short": "Return",
+     "weight": 0.14,
+     "instruction": "Come back to today.",
+     "lines": [
+      "These answers came from you. Keep what is useful.",
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "domains",
+   "category": "Domains of Existence",
+   "title": "Domains of Existence",
+   "art": "domains",
+   "blurb": "A widening, philosophical journey from the body to the cosmos.",
+   "durations": [
+    15,
+    20,
+    30
+   ],
+   "duration": 20,
+   "stages": [
+    {
+     "id": "body",
+     "name": "Physical awareness",
+     "short": "Body",
+     "weight": 0.16,
+     "instruction": "Begin with the body.",
+     "lines": [
+      "This is an experiential and philosophical meditation, a way of playing with perspective.",
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time.",
+      "Feel your body, its weight and its warmth. This is the nearest circle."
+     ],
+     "variant": false
+    },
+    {
+     "id": "self",
+     "name": "Personal identity",
+     "short": "Self",
+     "weight": 0.14,
+     "instruction": "Your name, your story.",
+     "lines": [
+      "Around the body is the person. Your name, your story, your likes and dislikes.",
+      "Notice them with interest. You have them, and you are also noticing them."
+     ],
+     "variant": false
+    },
+    {
+     "id": "others",
+     "name": "Relationships and groups",
+     "short": "Others",
+     "weight": 0.18,
+     "instruction": "Widen to people and communities.",
+     "lines": [
+      "Widen the circle to the people close to you.",
+      "Widen it again to the groups you belong to, at work, at home, in your community.",
+      "?And wider still, to your whole society, with all its different lives."
+     ],
+     "variant": false
+    },
+    {
+     "id": "earth",
+     "name": "Earth and stars",
+     "short": "Cosmos",
+     "weight": 0.22,
+     "instruction": "Widen to the planet and beyond.",
+     "lines": [
+      "Now sense the whole earth, turning, with its oceans and forests and countless living things.",
+      "Widen to the sun and the planets that circle it.",
+      "Imagine the great wheel of our galaxy, one among very many.",
+      "?Let your imagination reach as far as it likes, across the whole universe."
+     ],
+     "variant": false
+    },
+    {
+     "id": "observer",
+     "name": "Observer awareness",
+     "short": "Observer",
+     "weight": 0.18,
+     "instruction": "Who is aware of all this?",
+     "lines": [
+      "Who is aware of all these circles?",
+      "Rest as that awareness, wide and quiet.",
+      "Small concerns can be seen from here, without being dismissed."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return inward",
+     "short": "Return",
+     "weight": 0.12,
+     "instruction": "Come home, circle by circle.",
+     "lines": [
+      "Now come home, circle by circle. Galaxy, earth, people, person, body.",
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "movies",
+   "category": "Movies of Life",
+   "title": "Movies of Life",
+   "art": "movies",
+   "blurb": "Play a different life as a film, compare, and keep the lessons.",
+   "durations": [
+    10,
+    15,
+    20
+   ],
+   "duration": 15,
+   "variantLabel": "Which film?",
+   "variants": [
+    {
+     "id": "career",
+     "title": "A different career",
+     "lines": [
+      "Picture a film in which you chose a different kind of work."
+     ]
+    },
+    {
+     "id": "lifestyle",
+     "title": "A different lifestyle",
+     "lines": [
+      "Picture a film in which your days are arranged quite differently."
+     ]
+    },
+    {
+     "id": "decision",
+     "title": "A different decision",
+     "lines": [
+      "Picture a film that begins where you chose the other way."
+     ]
+    },
+    {
+     "id": "confident",
+     "title": "A more confident you",
+     "lines": [
+      "Picture a film in which you trusted yourself a little more."
+     ]
+    },
+    {
+     "id": "peaceful",
+     "title": "A more peaceful life",
+     "lines": [
+      "Picture a film with more room to breathe."
+     ]
+    }
+   ],
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Take your seat",
+     "short": "Arrive",
+     "weight": 0.16,
+     "instruction": "Settle into the quiet cinema.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time.",
+      "Imagine sitting in a quiet cinema, in a comfortable seat."
+     ],
+     "variant": false
+    },
+    {
+     "id": "watch",
+     "name": "Watch the film",
+     "short": "Watch",
+     "weight": 0.24,
+     "instruction": "See it as an audience member.",
+     "lines": [
+      "The screen begins to glow.",
+      "Watch the opening scene."
+     ],
+     "variant": true
+    },
+    {
+     "id": "enter",
+     "name": "Step into the film",
+     "short": "Enter",
+     "weight": 0.22,
+     "instruction": "Play the leading role.",
+     "lines": [
+      "Now step through the screen, and play the leading role.",
+      "What does a normal day in this film feel like?",
+      "What is better here?",
+      "What is harder here? Every life has something."
+     ],
+     "variant": false
+    },
+    {
+     "id": "compare",
+     "name": "Compare",
+     "short": "Compare",
+     "weight": 0.24,
+     "instruction": "Two films side by side.",
+     "lines": [
+      "Return to your seat, and put two films side by side. This one, and your present life.",
+      "What does the other film have that you value?",
+      "What does your present film have that you would not trade?",
+      "What one lesson could cross from one to the other?"
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return",
+     "short": "Return",
+     "weight": 0.14,
+     "instruction": "The lights come up.",
+     "lines": [
+      "The lights come up.",
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  },
+  {
+   "id": "relax",
+   "category": "Foundation",
+   "title": "Gentle Relaxation",
+   "art": "forest",
+   "blurb": "A simple introduction: settle, soften and breathe.",
+   "durations": [
+    5,
+    10,
+    15
+   ],
+   "duration": 5,
+   "stages": [
+    {
+     "id": "arrive",
+     "name": "Arrive",
+     "short": "Arrive",
+     "weight": 0.22,
+     "instruction": "Settle.",
+     "lines": [
+      "Welcome. Find a comfortable position, sitting or lying down.",
+      "Let your eyes close, or rest them softly on one spot.",
+      "You can stop at any moment. Nothing here needs to be done perfectly.",
+      "?Let the surface beneath you take your weight.",
+      "Take one easy breath in.",
+      "And let it leave in its own time."
+     ],
+     "variant": false
+    },
+    {
+     "id": "body",
+     "name": "Soften the body",
+     "short": "Soften",
+     "weight": 0.34,
+     "instruction": "Release each part.",
+     "lines": [
+      "Soften the muscles around your eyes and your forehead.",
+      "Let your jaw loosen, and your tongue rest.",
+      "Allow your shoulders to drop, just a little.",
+      "?Feel your arms growing heavy and warm.",
+      "?Let your chest and your belly be soft.",
+      "Release your hips, your legs, and the soles of your feet.",
+      "?Let your whole body rest at once."
+     ],
+     "variant": false
+    },
+    {
+     "id": "breath",
+     "name": "Breathe",
+     "short": "Breathe",
+     "weight": 0.3,
+     "instruction": "Count the breaths if you like.",
+     "lines": [
+      "Notice each breath as it comes.",
+      "If it helps, silently count one on the way out, then two, up to ten, and begin again.",
+      "If you lose count, simply start at one."
+     ],
+     "variant": false
+    },
+    {
+     "id": "return",
+     "name": "Return",
+     "short": "Return",
+     "weight": 0.14,
+     "instruction": "Come back.",
+     "lines": [
+      "Now, gently, begin to come back.",
+      "Notice the weight of your body, and the surface that supports you.",
+      "Hear the sounds of the room around you.",
+      "Move your fingers and your toes.",
+      "Take a fuller breath.",
+      "When you are ready, open your eyes, and take in the room you are really in."
+     ],
+     "variant": false
+    }
+   ]
+  }
+ ],
+ "checkins": [
+  "Simply rest here.",
+  "There is nowhere else you need to be.",
+  "If your mind has wandered, that is perfectly fine. Come back gently.",
+  "Let this be easy.",
+  "Notice your breathing, and leave it as it is.",
+  "Stay with whatever is here, without forcing anything.",
+  "Soften again wherever you have tightened."
+ ],
+ "grounding": [
+  "Let's come back together. Open your eyes, if they are closed.",
+  "Look around the room, and name three things you can see.",
+  "Press your feet into the floor, and feel your hands.",
+  "Take one comfortable breath. You are here, and you can take all the time you need."
+ ],
+ "preview": "Hello. I will be your guide. Take one easy breath, and let your shoulders soften."
+}
