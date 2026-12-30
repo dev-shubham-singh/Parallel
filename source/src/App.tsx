@@ -4,6 +4,7 @@ import { useRoute } from './hooks/router';
 import Home from './pages/Home';
 import { Practices, Setup } from './pages/Practices';
 import Player from './pages/Player';
+import { DeepLibrary, DeepSetup, InnerSetup } from './pages/Deep';
 import { Meditate, Builder, Program } from './pages/Meditate';
 import { Journal, EntryPage, Worksheet } from './pages/Journal';
 import { Selves, SelfPage } from './pages/Selves';
@@ -25,6 +26,8 @@ export default function App() {
       case 'builder': return <Builder key={path} id={b} day={Number(query.get('day')) || undefined} />;
       case 'program': return <Program />;
       case 'player': return <Player />;
+      case 'deep': return b ? <DeepSetup key={b} id={b} /> : <DeepLibrary />;
+      case 'inner': return <InnerSetup />;
       case 'journal': return b ? <EntryPage key={route} id={b} query={query} /> : <Journal />;
       case 'belief': return <Worksheet key="belief" kind="belief" />;
       case 'worksheet': return <Worksheet key={b} kind={b} />;

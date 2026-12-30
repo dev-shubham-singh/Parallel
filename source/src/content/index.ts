@@ -1,5 +1,6 @@
 import data from './practices.json';
 import voiceData from './voices.json';
+import { DEEP_CLIPS, deepPractice } from './deep';
 
 export interface Stage { id: string; name: string; short: string; weight: number; instruction: string; lines: string[]; variant: boolean }
 export interface Variant { id: string; title: string; lines: string[] }
@@ -11,8 +12,8 @@ export const PRACTICES = data.practices as Practice[];
 export const CHECKINS: string[] = data.checkins;
 export const GROUNDING: string[] = data.grounding;
 export const PREVIEW: string = data.preview;
-export const practice = (id: string) => PRACTICES.find(p => p.id === id) ?? PRACTICES[0];
-export const VOICE_CLIPS = voiceData as unknown as Record<string, Record<string, [string, number]>>;
+export const practice = (id: string, voice?: string): Practice => deepPractice(id, voice) ?? PRACTICES.find(p => p.id === id) ?? PRACTICES[0];
+export const VOICE_CLIPS = { ...voiceData, ...DEEP_CLIPS } as unknown as Record<string, Record<string, [string, number]>>;
 export const VOICES = [
   { id: 'heart', label: 'Warm Female', note: 'Warm, soft (American)' },
   { id: 'emma', label: 'Gentle Female', note: 'Calm, clear (British)' },

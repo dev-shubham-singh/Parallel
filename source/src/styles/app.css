@@ -158,3 +158,27 @@ input[type=range]{width:100%;height:36px;accent-color:var(--gold)}
 @keyframes rise{to{transform:translateY(-105vh) translateX(30px);opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .calm *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+
+.lang{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--gold);border-radius:99px;padding:3px;background:var(--glass)}
+.lang button{min-height:46px;border-radius:99px;font-weight:600}
+.lang button.on{background:linear-gradient(#fbe6bd,#dcab68);color:#2a1608}
+.journey{display:flex;flex-direction:column;gap:6px;padding:90px 14px 14px;border-radius:22px;border:1px solid var(--line);}
+.journey{background-size:cover}
+.journey strong{font:600 26px/1.1 var(--serif);color:var(--gold2)}.journey span{font-size:14px;color:var(--muted)}.journey small{color:var(--gold)}
+.journey div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.journey .btn{padding:8px 10px;font-size:14px}
+.surprise span{display:flex;flex-direction:column;line-height:1.1;text-align:left}.surprise small{font:500 11px var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.deep-item{display:flex;flex-direction:column;gap:6px;padding:10px}.deep-open{display:flex;gap:12px;text-align:left;width:100%}
+.deep-open img{width:76px;height:76px;border-radius:14px;object-fit:cover;flex:none}
+.deep-item .toggle{font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.qlist{display:flex;flex-direction:column;gap:8px}.qlist .chip{text-align:left;border-radius:16px;padding:10px 16px}
+.mine{display:flex;gap:8px}.mine .chip{flex:1;text-align:left}
+.stars{position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(1.4px 1.4px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 130px 90px,#f8e2b8,transparent),radial-gradient(1.2px 1.2px at 75px 160px,#d9c6ff,transparent);background-size:170px 210px;animation:twinkle 7s ease-in-out infinite alternate;opacity:.5}
+@keyframes twinkle{to{opacity:.15}}
+.player.dark{background:#000;justify-content:center}
+.player.dark::before,.player.dark>.player-bg,.player.dark>.stars,.player.dark>.motes,.player.dark>.ring,.player.dark>.stepper,.player.dark>.instruction,.player.dark>.chrome,.player.dark>.player-top,.player.dark>.intention{display:none}
+.player.dark>.ground-btn{margin-top:40px;opacity:.6}
+.dark-ctl{display:flex;flex-direction:column;align-items:center;gap:12px;opacity:.6}
+.play-min{width:64px;height:64px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2)}
+.player.deep .stepper span{white-space:nowrap}
+.player.deep .stepper li:not(.now) span{visibility:hidden}

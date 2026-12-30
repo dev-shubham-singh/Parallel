@@ -4,12 +4,13 @@ export interface Prefs {
   voice: string; rate: number; gap: number; narration: number; ambient: number; music: number; ambience: string;
   musicOn: boolean; fade: boolean; duration: number; haptics: boolean; theme: 'cosmic' | 'midnight' | 'dusk';
   reducedMotion: boolean; captions: boolean; keepAwake: boolean; reminder: string; name: string;
+  lang: 'en' | 'hi'; shuffle: 'cycle' | 'smart' | 'random';
 }
 export const DEFAULT_PREFS: Prefs = { voice: 'heart', rate: 1, gap: 1, narration: 100, ambient: 45, music: 25, ambience: 'cosmic',
-  musicOn: false, fade: true, duration: 0, haptics: true, theme: 'cosmic', reducedMotion: false, captions: true, keepAwake: true, reminder: '', name: '' };
+  musicOn: false, fade: true, duration: 0, haptics: true, theme: 'cosmic', reducedMotion: false, captions: true, keepAwake: true, reminder: '', name: '', lang: 'en', shuffle: 'cycle' };
 
 export interface Entry { id: string; created: number; updated: number; title: string; answers: Record<string, string>; text: string;
-  mood: string; tags: string[]; sessionId?: string; selfId?: string; practiceId?: string; kind: 'reflection' | 'belief' | 'worksheet' }
+  mood: string; tags: string[]; sessionId?: string; selfId?: string; practiceId?: string; kind: 'reflection' | 'belief' | 'worksheet'; voice?: string }
 export interface Journey { id: string; created: number; name: string; practiceId: string; variant: string; identity: string; art: string;
   voice: string; ambience: string; minutes: number; stages: string[]; intention: string }
 export interface Self { id: string; created: number; updated: number; name: string; description: string; art: string; characteristics: string;
@@ -61,7 +62,7 @@ export const uid = () => Date.now().toString(36) + Math.random().toString(36).sl
 
 /* ---- backup ---- */
 export async function exportData() {
-  const out: Record<string, unknown> = { app: 'infinite-self', version: 1, exported: new Date().toISOString(), prefs, program: load('is.program', {}) };
+  const out: Record<string, unknown> = { app: 'infinite-self', version: 1, exported: new Date().toISOString(), prefs, program: load('is.program', {}), shuffle: load('is.shuffle', null), questions: load('is.questions', []) };
   for (const t of TABLES) out[t] = await all(t);
   return JSON.stringify(out, null, 2);
 }
@@ -71,6 +72,8 @@ export async function importData(json: string) {
   for (const t of TABLES) for (const row of Array.isArray(d[t]) ? d[t] : []) if (row && typeof row.id === 'string') await put(t, row);
   if (d.prefs) setPrefs(d.prefs);
   if (d.program) save('is.program', d.program);
+  if (d.shuffle) save('is.shuffle', d.shuffle);
+  if (Array.isArray(d.questions)) save('is.questions', [...new Set([...load<string[]>('is.questions', []), ...d.questions])]);
 }
 export async function clearAll() {
   for (const t of TABLES) { memory[t].clear(); await run(t, 'readwrite', s => s.clear()); }

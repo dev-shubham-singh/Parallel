@@ -6,7 +6,7 @@ import { renderNarration } from './narration';
 import { renderBed, SR } from './ambience';
 
 export interface SessionConfig { practiceId: string; minutes: number; variant: string; stageIds?: string[]; intention?: string;
-  voice: string; ambience: string; title: string; art: string; selfId?: string; programDay?: number }
+  voice: string; ambience: string; title: string; art: string; selfId?: string; programDay?: number; hold?: number; question?: string; resume?: number }
 
 /** Two <audio> elements created once; they are unlocked inside the tap that opens the player. */
 const make = () => { const a = new Audio(); a.preload = 'auto'; a.setAttribute('playsinline', ''); return a; };
@@ -50,10 +50,10 @@ export function useSession(cfg: SessionConfig) {
   useEffect(() => {
     let dead = false;
     const prefs = getPrefs();
-    const keep = prevTotal.current ? voiceEl.currentTime / prevTotal.current : 0;
+    const keep = prevTotal.current ? voiceEl.currentTime / prevTotal.current : cfg.resume ?? 0;
     setStatus('loading'); setNotice('');
     rate.current = prefs.rate;
-    const timeline = buildTimeline({ practice: findPractice(cfg.practiceId), minutes: cfg.minutes, variant: cfg.variant, stageIds: cfg.stageIds, voice, rate: prefs.rate, gap: prefs.gap });
+    const timeline = buildTimeline({ practice: findPractice(cfg.practiceId, voice), hold: cfg.hold, minutes: cfg.minutes, variant: cfg.variant, stageIds: cfg.stageIds, voice, rate: prefs.rate, gap: prefs.gap });
     (async () => {
       const n = await renderNarration(timeline, voice, prefs.narration);
       await new Promise(r => setTimeout(r, 30));
@@ -85,11 +85,14 @@ export function useSession(cfg: SessionConfig) {
       last.current = t; setTime(t);
     };
     const onEnd = () => { if (!mine()) return; bedEl.pause(); setPlaying(false); setStatus('done'); };
-    const onPause = () => { if (!mine() || voiceEl.ended || voiceEl.dataset.fading) return; bedEl.pause(); setPlaying(false); };
-    const onPlay = () => { if (!mine()) return; setPlaying(true); if (urls.current.bed && bedEl.paused) bedEl.play().catch(() => {}); };
+    const onPause = () => { if (!mine() || voiceEl.ended || voiceEl.dataset.fading) return; bedEl.pause(); setPlaying(false); if (wantPlay.current) setNotice('Audio was interrupted. Tap play to continue.'); };
+    const onVisible = () => { if (!document.hidden && mine() && wantPlay.current && voiceEl.paused && !voiceEl.ended) { setPlaying(false); setNotice('Audio was interrupted. Tap play to continue.'); } };
+    document.addEventListener('visibilitychange', onVisible);
+    const onPlay = () => { if (!mine()) return; setNotice(n => n.startsWith('Audio was') ? '' : n); setPlaying(true); if (urls.current.bed && bedEl.paused) bedEl.play().catch(() => {}); };
     voiceEl.addEventListener('timeupdate', onTime); voiceEl.addEventListener('ended', onEnd);
     voiceEl.addEventListener('pause', onPause); voiceEl.addEventListener('play', onPlay);
     return () => {
+      document.removeEventListener('visibilitychange', onVisible);
       voiceEl.removeEventListener('timeupdate', onTime); voiceEl.removeEventListener('ended', onEnd);
       voiceEl.removeEventListener('pause', onPause); voiceEl.removeEventListener('play', onPlay);
       voiceEl.pause(); bedEl.pause();

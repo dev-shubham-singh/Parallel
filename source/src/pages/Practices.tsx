@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { PRACTICES, practice, VOICES, AMBIENCES } from '../content';
 import { usePrefs, setPrefs, useTable } from '../data/store';
 import { go } from '../hooks/router';
-import { Page, PracticeCard, Chips, Field } from '../components/ui';
+import { Page, PracticeCard, Chips, Field, Row } from '../components/ui';
 import { buildTimeline } from '../audio/timeline';
 import { quickStart } from './player-launch';
 
@@ -10,6 +10,7 @@ export function Practices() {
   const [cat, setCat] = useState('All');
   const cats = ['All', ...PRACTICES.map(p => p.category)];
   return <Page title="Practices" sub="Find your way in" noBack>
+    <Row image="cosmos" badge="New" title="Deep Inner Dialogue" meta="15 meditations · English and Hinglish" onClick={() => go('/deep')} />
     <Chips label="Category" value={cat} options={cats.map(c => [c, c] as const)} onChange={setCat} />
     {PRACTICES.filter(p => cat === 'All' || p.category === cat).map(p => <PracticeCard key={p.id} p={p} />)}
   </Page>;

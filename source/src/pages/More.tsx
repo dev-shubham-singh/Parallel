@@ -1,6 +1,9 @@
 import { useRef, useState } from 'react';
 import { Download, Upload, Trash2, Volume2 } from 'lucide-react';
 import { AMBIENCES, PREVIEW, VOICES, VOICE_CLIPS, practice } from '../content';
+import { DEEP_EXTRA, DEEP_VOICES } from '../content/deep';
+import { MODES, MODE_NOTE } from '../utils/shuffle';
+import { LangPicker } from './Deep';
 import { clearAll, download, exportData, importData, setPrefs, usePrefs, useTable } from '../data/store';
 import { Page, Chips, Slider, Toggle, Field } from '../components/ui';
 import { stats, date } from '../utils/progress';
@@ -23,14 +26,16 @@ export function SettingsPage() {
   const p = usePrefs(), file = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState(''); const [dl, setDl] = useState('');
   const preview = () => { const c = VOICE_CLIPS[p.voice]?.[PREVIEW]; if (c) { const a = new Audio(`./audio/${p.voice}/${c[0]}.mp3`); a.playbackRate = p.rate; a.play(); } };
-  const offline = async () => {
-    const ids = Object.values(VOICE_CLIPS[p.voice] ?? {}).map(c => c[0]);
+  const [dl2, setDl2] = useState('');
+  const deepVoice = DEEP_VOICES[p.lang].id;
+  const offline = async (voice = p.voice, show = setDl) => {
+    const ids = Object.values(VOICE_CLIPS[voice] ?? {}).map(c => c[0]);
     const cache = await caches.open('narration-v1'); let n = 0, fail = 0;
     for (let i = 0; i < ids.length; i += 8) {
-      await Promise.all(ids.slice(i, i + 8).map(async id => { const u = `./audio/${p.voice}/${id}.mp3`; try { if (!(await cache.match(u))) await cache.add(u); } catch { fail++; } n++; }));
-      setDl(`${Math.round(n / ids.length * 100)}%`);
+      await Promise.all(ids.slice(i, i + 8).map(async id => { const u = `./audio/${voice}/${id}.mp3`; try { if (!(await cache.match(u))) await cache.add(u); } catch { fail++; } n++; }));
+      show(`${Math.round(n / ids.length * 100)}%`);
     }
-    setDl(fail ? `${fail} files failed. Try again.` : 'Ready offline ✓');
+    show(fail ? `${fail} files failed. Try again.` : 'Ready offline ✓');
   };
   const reminder = () => {
     const [h, m] = p.reminder.split(':');
@@ -39,11 +44,18 @@ export function SettingsPage() {
   };
   return <Page title="Settings" nav={false}>
     <Field label="Your name (for the welcome)" value={p.name} onChange={name => setPrefs({ name })} />
-    <h2>Voice</h2>
+    <h2>Deep Inner Dialogue</h2>
+    <h3>Language</h3><LangPicker />
+    <p className="muted">Voice: {DEEP_VOICES[p.lang].label}. A neural voice, recorded in advance.</p>
+    <button className="btn" onClick={() => { const c = VOICE_CLIPS[deepVoice]?.[DEEP_EXTRA[deepVoice].preview]; if (c) new Audio(`./audio/${deepVoice}/${c[0]}.mp3`).play(); }}><Volume2 size={16} />Hear this narrator</button>
+    <button className="btn" onClick={() => offline(deepVoice, setDl2)}><Download size={16} />{dl2 || 'Save these meditations for offline use'}</button>
+    <h3>Shuffle mode</h3><Chips label="Shuffle mode" value={p.shuffle} options={MODES} onChange={shuffle => setPrefs({ shuffle })} />
+    <p className="muted">{MODE_NOTE[p.shuffle]}</p>
+    <h2>Practice voice</h2>
     <Chips label="Voice" value={p.voice} options={VOICES.map(v => [v.id, v.label] as const)} onChange={voice => setPrefs({ voice })} />
     <p className="muted">{VOICES.find(v => v.id === p.voice)?.note}. Neural voices, recorded in advance.</p>
     <button className="btn" onClick={preview}><Volume2 size={16} />Hear this voice</button>
-    <button className="btn" onClick={offline}><Download size={16} />{dl || 'Save this voice for offline use'}</button>
+    <button className="btn" onClick={() => offline()}><Download size={16} />{dl || 'Save this voice for offline use'}</button>
     <Slider label="Narration speed" value={p.rate} min={0.85} max={1.15} step={0.05} onChange={rate => setPrefs({ rate })} format={v => `${v.toFixed(2)}×`} />
     <h3>Pause between sentences</h3><Chips label="Pause" value={p.gap} options={[[0.6, 'Short'], [1, 'Natural'], [1.8, 'Spacious']] as const} onChange={gap => setPrefs({ gap })} />
     <h2>Sound</h2>
@@ -55,7 +67,7 @@ export function SettingsPage() {
     <Toggle label="Fade in and out" value={p.fade} onChange={fade => setPrefs({ fade })} />
     <h2>Experience</h2>
     <h3>Theme</h3><Chips label="Theme" value={p.theme} options={[['cosmic', 'Cosmic'], ['midnight', 'Midnight'], ['dusk', 'Dusk']] as const} onChange={theme => setPrefs({ theme })} />
-    <h3>Default session length</h3><Chips label="Default length" value={p.duration} options={[[0, 'Per practice'], [5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30']] as const} onChange={duration => setPrefs({ duration })} />
+    <h3>Default session length</h3><Chips label="Default length" value={p.duration} options={[[0, 'Per practice'], [5, '5'], [10, '10'], [15, '15'], [20, '20'], [25, '25'], [30, '30'], [40, '40']] as const} onChange={duration => setPrefs({ duration })} />
     <Toggle label="Captions" value={p.captions} onChange={captions => setPrefs({ captions })} />
     <Toggle label="Reduce motion" value={p.reducedMotion} onChange={reducedMotion => setPrefs({ reducedMotion })} />
     <Toggle label="Keep screen awake" value={p.keepAwake} onChange={keepAwake => setPrefs({ keepAwake })} />
@@ -72,6 +84,6 @@ export function SettingsPage() {
     {msg && <p className="note" role="status">{msg}</p>}
     <h2>Privacy</h2><p className="muted">Everything you write stays in this browser on this device. There is no account, no server and no analytics. Clearing Safari's website data removes it, so export a backup now and then.</p>
     <h2>About</h2><p className="muted">Infinite Self 1.0. Guided imagination and reflection, inspired by ideas in Frederick E. Dodson's “Parallel Universes of Infinite Self”. All narration is original. This is an independent personal project, not affiliated with the author. Parallel realities are treated as a philosophical idea, not verified science. It is not medical or psychological treatment. Do not use it while driving or operating machinery, and stop if it leaves you distressed or disconnected.</p>
-    <p className="muted">Voices: Kokoro-82M text-to-speech (Apache 2.0). Artwork and ambience: generated for this app.</p>
+    <p className="muted">Voices: Kokoro-82M neural text-to-speech (Apache 2.0). Artwork and ambience: generated for this app.</p>
   </Page>;
 }

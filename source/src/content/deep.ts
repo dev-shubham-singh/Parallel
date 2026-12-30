@@ -1,0 +1,13 @@
+import data from './deep.json';
+import type { Practice } from './index';
+export type Lang = 'en' | 'hi';
+export const LANGS: readonly (readonly [Lang, string])[] = [['en', 'English'], ['hi', 'Hinglish']];
+export const DEEP_VOICES: Record<Lang, { id: string; label: string }> = { en: { id: 'd-en', label: 'Warm female (English)' }, hi: { id: 'd-hi', label: 'Indian female (Hinglish)' } };
+type DeepPractice = Practice & { ambience: string };
+const all = data.practices as unknown as Record<string, DeepPractice[]>;
+export const DEEP_CLIPS = data.clips as unknown as Record<string, Record<string, [string, number]>>;
+export const DEEP_EXTRA = data.extra as unknown as Record<string, { grounding: string[]; preview: string }>;
+export const DEEP = all['d-en'].filter(p => p.id !== 'inner');
+export const DEEP_IDS = DEEP.map(p => p.id);
+export const deepPractice = (id: string, voice = 'd-en') => (all[voice] ?? all['d-en']).find(p => p.id === id);
+export const clean = (line: string) => line.replace(/^\?/, '').replace(/\|(\d+|H)$/, '');

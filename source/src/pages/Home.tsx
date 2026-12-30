@@ -6,6 +6,7 @@ import { go } from '../hooks/router';
 import { stats, date } from '../utils/progress';
 import { Nav, PracticeCard, Row, Section } from '../components/ui';
 import { quickStart } from './player-launch';
+import { NextJourney } from './Deep';
 import type { SessionConfig } from '../audio/useSession';
 
 const REFLECTIONS = ['What felt easy today?', 'Where did you meet something with patience?', 'Which version of you showed up this morning?',
@@ -15,6 +16,7 @@ export default function Home() {
   const history = useTable('history') ?? [], journal = useTable('journal') ?? [], prefs = usePrefs();
   const s = stats(history);
   const last = load<SessionConfig | null>('is.last', null);
+  const at = load<{ at: number } | null>('is.progress', null)?.at ?? 0;
   const done = load<Record<number, boolean>>('is.program', {});
   const next = PROGRAM.find(d => !done[d.day]) ?? PROGRAM[0];
   const hour = new Date().getHours();
@@ -32,11 +34,12 @@ export default function Home() {
     <div className="body">
       <button className="btn gold big lift" onClick={() => go('/practice/pure')}><Play size={20} fill="currentColor" />Begin a Journey<ChevronRight size={20} /></button>
       <p className="welcome">{hello}{prefs.name ? `, ${prefs.name}` : ''}. Take your time.</p>
+      <NextJourney />
       <div className="quad">
         {([['/practices', 'Practices', Flower2], ['/meditate', 'Journeys', Layers], ['/journal', 'Journal', BookOpen], ['/selves', 'My Selves', UserRound]] as const).map(([to, l, I]) =>
           <button key={to} className="card" onClick={() => go(to)}><I size={24} strokeWidth={1.4} />{l}</button>)}
       </div>
-      {last && <Section title="Continue Last Session"><Row image={last.art} title={last.title} meta={`${last.minutes} min`} onClick={() => quickStart(last)} /></Section>}
+      {last && <Section title="Continue Last Session"><Row image={last.art} title={last.title} meta={at ? `${last.minutes} min · resume at ${Math.round(at * 100)}%` : `${last.minutes} min`} onClick={() => quickStart({ ...last, resume: at })} /></Section>}
       <Section title="Daily Practice" more="30 days" to="/program">
         <Row image={practice(next.practiceId ?? 'relax').art} badge={`Day ${next.day}`} title={next.title} meta={next.minutes ? `${next.minutes} min` : 'Reflection'} onClick={() => go('/program')} />
       </Section>
